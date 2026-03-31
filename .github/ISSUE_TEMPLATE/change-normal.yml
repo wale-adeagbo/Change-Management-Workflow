@@ -1,0 +1,90 @@
+name: Change request (Normal)
+description: Full RFC for a non-standard change (ITIL normal change)
+title: "[CHANGE] "
+labels:
+  - "change:normal"
+  - "status:draft"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Normal change** — complete assessment and approval before implementation. Add this issue to the repository **Projects** board (tab: Projects) and update `status:*` labels as you progress.
+  - type: input
+    id: service
+    attributes:
+      label: Service / system / area
+      description: What is affected?
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary — what is changing and why?
+    validations:
+      required: true
+  - type: textarea
+    id: plan
+    attributes:
+      label: Implementation plan
+      description: Ordered steps, owners, and duration.
+    validations:
+      required: true
+  - type: textarea
+    id: rollback
+    attributes:
+      label: Rollback / backout plan
+    validations:
+      required: true
+  - type: textarea
+    id: verify
+    attributes:
+      label: Verification / test plan
+      description: How you will prove success (monitoring, smoke tests, etc.).
+    validations:
+      required: true
+  - type: input
+    id: window
+    attributes:
+      label: Planned window (date, time, timezone)
+    validations:
+      required: true
+  - type: dropdown
+    id: risk
+    attributes:
+      label: Risk
+      options:
+        - low
+        - medium
+        - high
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact and dependencies
+      description: Users, integrations, data, downtime expected.
+    validations:
+      required: true
+  - type: textarea
+    id: comms
+    attributes:
+      label: Communication
+      description: Who needs to know (internal / external)?
+    validations:
+      required: false
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Before approval
+      options:
+        - label: Linked PR(s) will reference this issue number
+        - label: Rollback is technically feasible within the window
+  - type: textarea
+    id: approval
+    attributes:
+      label: Approval (after CAB / delegate signs off)
+      description: Paste approver name, role, and date. Replace label `status:draft` with `status:approved`.
+      value: |-
+        Approved by:
+        Role:
+        Date:

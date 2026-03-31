@@ -1,0 +1,53 @@
+name: Change request (Emergency)
+description: Expedited change to restore service or mitigate major risk
+title: "[CHANGE] EMERGENCY: "
+labels:
+  - "change:emergency"
+  - "status:draft"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Emergency change** — implement to resolve immediate incident or critical exposure. Record decisions here; complete **PIR** after stabilization.
+  - type: textarea
+    id: incident
+    attributes:
+      label: Incident / driver | Why this cannot wait
+      description: Ticket ID, severity, or security context.
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What will change (concrete steps)
+    validations:
+      required: true
+  - type: textarea
+    id: rollback
+    attributes:
+      label: Rollback / mitigation if change fails
+    validations:
+      required: true
+  - type: input
+    id: implementer
+    attributes:
+      label: Implementing owner (name)
+    validations:
+      required: true
+  - type: input
+    id: notified
+    attributes:
+      label: Who was notified (roles or channel), and when?
+    validations:
+      required: true
+  - type: textarea
+    id: post_pir
+    attributes:
+      label: Post-implementation review (PIR) — fill after the change
+      description: What went well, what broke, follow-up actions, date completed.
+      value: |-
+        Completed (date):
+
+        Outcome:
+
+        Follow-ups:

@@ -1,0 +1,58 @@
+name: Change request (Standard)
+description: Pre-approved, repeatable change (low overhead)
+title: "[CHANGE] Standard: "
+labels:
+  - "change:standard"
+  - "status:draft"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Standard change** — must match a documented, pre-approved procedure. If this is novel or high risk, use **Change request (Normal)** instead.
+  - type: input
+    id: procedure
+    attributes:
+      label: Standard procedure name or doc link
+      description: e.g. “Monthly dependency patch — see wiki …”
+    validations:
+      required: true
+  - type: input
+    id: service
+    attributes:
+      label: Service / component
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: What you are doing (one paragraph)
+    validations:
+      required: true
+  - type: input
+    id: window
+    attributes:
+      label: Planned window (date, time, timezone)
+    validations:
+      required: true
+  - type: dropdown
+    id: risk
+    attributes:
+      label: Risk (must align with the standard procedure tier)
+      options:
+        - low
+        - medium
+    validations:
+      required: true
+  - type: textarea
+    id: rollback
+    attributes:
+      label: Rollback (per procedure or specific steps)
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmations
+      options:
+        - label: This change fits an existing approved standard (not a one-off)
+        - label: I will link PR(s) to this issue
