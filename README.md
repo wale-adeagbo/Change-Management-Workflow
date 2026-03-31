@@ -6,7 +6,9 @@ This repository is a **central RFC log**: GitHub **issue forms** for Normal / St
 
 Open the RFC issue **here**, then in your app repo’s PR description link it:
 
-`Refs <owner>/<this-repo>#<number>`
+`Refs wale-adeagbo/Change-Management-Workflow#<number>`
+
+Canonical URL: [github.com/wale-adeagbo/Change-Management-Workflow](https://github.com/wale-adeagbo/Change-Management-Workflow)
 
 (Or copy `.github/` into another repository if you prefer per-repo RFCs.)
 
