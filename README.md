@@ -6,7 +6,7 @@ This repository is a **central RFC log**: GitHub **issue forms** for Normal / St
 
 Open the RFC issue **here**, then in your app repo’s PR description link it:
 
-`Refs wale-adeagbo/change-management#<number>`
+`Refs <owner>/<this-repo>#<number>`
 
 (Or copy `.github/` into another repository if you prefer per-repo RFCs.)
 

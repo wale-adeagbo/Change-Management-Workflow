@@ -4,7 +4,7 @@
 
 ## Change management
 
-- [ ] **RFC issue:** #<!-- link the change-management issue, e.g. wale-adeagbo/change-management#42 -->
+- [ ] **RFC issue:** <!-- e.g. owner/change-itil#42 or #42 if same repo -->
 - [ ] Issue has appropriate `change:*` and `status:approved` (or emergency path documented) before merge/deploy to production
 
 ## Risk & verification
